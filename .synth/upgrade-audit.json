@@ -1,7 +1,7 @@
 {
   "slug": "skid-iso-20-materials",
   "root_kind": "poiesis",
-  "local_path": "C:\\github\\poiesis\\skid-iso-20-materials",
+  "local_path": "<workspace>\poiesis\\skid-iso-20-materials",
   "target_github_repo": "https://github.com/qualia-poiesis/skid-iso-20-materials",
   "family_id": "modular_iso20_skid",
   "batch_wave": "Wave 5 — ISO-20 Modular Skids & Synfuel Process Twins",
