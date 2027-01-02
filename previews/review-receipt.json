@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 178816,
-    "path": "\\\\?\\C:\\github\\poiesis\\skid-iso-20-materials\\dist\\skid-iso-20-materials.10d",
+    "path": "skid-iso-20-materials/dist/skid-iso-20-materials.10d",
     "sha256": "b543430bd8ee95d7b2e8be6fa69e646195955d70d36c92775e692e8f81fe0152"
   },
   "textures": {
     "asset_key": "outputs/skid-iso-20-materials.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\skid-iso-20-materials\\dist\\skid-iso-20-materials.hmc",
+    "hmc_path": "skid-iso-20-materials/dist/skid-iso-20-materials.hmc",
     "hmc_sha256": "fd0f919f575749048ebef99b25151030df18d3819d548702d95c57e0ab64df50",
     "requested": 0,
     "resident": 0
